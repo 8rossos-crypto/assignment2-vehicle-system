@@ -9,7 +9,7 @@ public class Main {
         Driver d2 = new Driver("Askar", "KZ654321");
         Driver d3= new Driver("Zhanerke","KZ789456");
 
-        c1.setDriver(d3);
+        c1.setDriver(d1);
         m1.setDriver(d1);
         t1.setDriver(d2);
 
